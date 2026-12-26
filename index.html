@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#260d20"><title>A little surprise for Chitti ♡</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="night-glow"></div><div class="falling-layer" id="fallingLayer" aria-hidden="true"></div>
+<div class="bg-audio" id="bgAudio" aria-hidden="true"></div>
+<button class="music-btn" id="musicBtn" type="button" aria-label="Play background song" title="Play background song">♪</button>
+<main class="stage">
+  <div class="top-note">A tiny surprise, made just for you <span>♡</span></div>
+  <section class="intro" id="intro">
+    <div class="eyebrow">to my favourite human</div>
+    <h1>Hey, <em>Chitti!</em></h1>
+    <p class="subtitle">I have a little something for you...</p>
+    <div class="envelope-wrap" id="envelopeWrap" role="button" tabindex="0" aria-label="Open the surprise envelope">
+      <div class="envelope-shadow"></div>
+      <div class="envelope">
+        <div class="letter-peek"><span>A little note</span><b>♡</b></div>
+        <div class="envelope-back"></div><div class="envelope-front"></div>
+        <div class="envelope-flap"></div><div class="wax-seal">♡</div>
+      </div>
+      <div class="envelope-label">OPEN YOUR SURPRISE <span>↗</span></div>
+    </div>
+    <div class="kitty-wrap"><img class="kitty" src="assets/chitti-kitten-roses.png" alt="A cute kitten holding a bouquet of roses"><span class="kitty-caption">flowers for my favourite girl 🌹</span></div>
+    <button class="open-button" id="openButton">Open it, Chitti ♡</button>
+    <div class="tiny-footer">P.S. There may be a few happy tears. Don't blame me. 🥹</div>
+  </section>
+
+  <section class="letter-screen hidden" id="letterScreen">
+    <div class="letter-heading"><span class="mini-heart">♡</span><p class="eyebrow">a letter from your person</p><h2>Letter with <em>Love</em></h2><p class="letter-intro">Read it slowly… every word comes with a hug.</p></div>
+    <article class="paper">
+      <div class="paper-decoration">✿ <span>♡</span> ✿</div>
+      <div class="letter-text" id="letterText"></div>
+      <div class="signature">forever your partner in crime <span>♡</span></div>
+    </article>
+    <div class="end-note">And one more thing…</div>
+    <button class="final-button" id="finalButton">One last surprise for you ✨</button>
+  </section>
+
+  <section class="final-screen hidden" id="finalScreen">
+    <div class="final-card">
+      <div class="final-kicker">a little reminder</div>
+      <h2>You're loved more<br>than you know, <em>Chitti.</em></h2>
+      <img src="assets/chitti-kitten-roses.png" alt="Kitten bringing roses" class="final-kitty">
+      <p>Whenever you need me, a thousand times…<br><strong>I'll be there a million times for you.</strong></p>
+      <div class="birthday-line">Happy Birthday, Harshitha! 🎂💗</div>
+      <button id="celebrateButton" class="final-button">Send some extra love ♡</button>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body></html>
